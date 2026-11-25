@@ -52,7 +52,24 @@ DivZero AI Runtime 不是一个只会在聊天框回答问题的 AI Mod。它让
 
 新内容不是只停留在 AI 的回答里。AI 生成的运行时内容会进入游戏世界，朋友们可以在同一个世界中看到新生物、获得和使用新物品、体验新的互动机制。生成后还可以继续修改已有定义，而不是每次都从零制作。
 
-这些能力通过 **Minecraft Mod 内的运行时内容系统** 实现；无需为了每次创建新玩法而退出当前联机游戏、重新编译并安装另一套独立 Mod。创建权限、使用权限和联机部署仍遵循服务器配置及当前发布版本的要求。
+这些能力通过 **Minecraft Mod 内的运行时内容系统** 实现；无需为了每次创建新玩法而退出当前联机游戏、重新编译并安装另一套独立 Mod。
+<img width="1920" height="1080" alt="5caad4b953877a6f6cf4f117ac43384f" src="https://github.com/user-attachments/assets/92298ad9-7194-4845-b18b-71e5c7496621" />
+
+<img width="2560" height="1494" alt="c0b3a6c18d50bba80f5d18e17ae8da77" src="https://github.com/user-attachments/assets/87431bc0-b888-4b9b-a7fa-3c4dbb9ac2ec" />
+
+
+
+https://github.com/user-attachments/assets/874c42f8-dcb0-4942-9140-6971e1151c38
+
+
+
+
+
+
+
+
+
+
 
 ## 原生 Minecraft AI Mod：无需 MCP
 
