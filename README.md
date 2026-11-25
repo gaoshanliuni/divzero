@@ -53,23 +53,27 @@ DivZero AI Runtime 不是一个只会在聊天框回答问题的 AI Mod。它让
 新内容不是只停留在 AI 的回答里。AI 生成的运行时内容会进入游戏世界，朋友们可以在同一个世界中看到新生物、获得和使用新物品、体验新的互动机制。生成后还可以继续修改已有定义，而不是每次都从零制作。
 
 这些能力通过 **Minecraft Mod 内的运行时内容系统** 实现；无需为了每次创建新玩法而退出当前联机游戏、重新编译并安装另一套独立 Mod。
-<img width="1920" height="1080" alt="5caad4b953877a6f6cf4f117ac43384f" src="https://github.com/user-attachments/assets/92298ad9-7194-4845-b18b-71e5c7496621" />
 
-<img width="2560" height="1494" alt="c0b3a6c18d50bba80f5d18e17ae8da77" src="https://github.com/user-attachments/assets/87431bc0-b888-4b9b-a7fa-3c4dbb9ac2ec" />
+### 实机截图
 
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/92298ad9-7194-4845-b18b-71e5c7496621" alt="AI 创建的紫发随从生物在河岸边与玩家互动" width="100%" />
+      <p align="center"><sub>AI 现场创建的随从生物</sub></p>
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/87431bc0-b888-4b9b-a7fa-3c4dbb9ac2ec" alt="Minecraft 联机世界中的自定义实体近景" width="100%" />
+      <p align="center"><sub>自定义实体在游戏场景中的实机展示</sub></p>
+    </td>
+  </tr>
+</table>
 
+### 视频演示
+
+以下为联机世界中的实机演示：
 
 https://github.com/user-attachments/assets/874c42f8-dcb0-4942-9140-6971e1151c38
-
-
-
-
-
-
-
-
-
-
 
 ## 原生 Minecraft AI Mod：无需 MCP
 
@@ -251,6 +255,27 @@ For example, while exploring or building with friends, ask:
 These are **in-game creations, not just chat responses**. Players in the same multiplayer world can see newly created creatures, obtain and use generated items, and experience the interactions together. Existing creations can also be refined later without starting over.
 
 DivZero uses its **native Minecraft mod runtime-content system** to enable these experiences as you play; creating new gameplay does not require leaving the active multiplayer session to compile and install another standalone mod. Server permissions, player access, and installation requirements still apply.
+
+### In-game screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/92298ad9-7194-4845-b18b-71e5c7496621" alt="A purple-haired companion creature created by AI beside the river" width="100%" />
+      <p align="center"><sub>AI-created companion creature in the world</sub></p>
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/87431bc0-b888-4b9b-a7fa-3c4dbb9ac2ec" alt="Close-up view of custom in-game content in a Minecraft multiplayer world" width="100%" />
+      <p align="center"><sub>Custom entity shown in the live game world</sub></p>
+    </td>
+  </tr>
+</table>
+
+### Video demo
+
+Live multiplayer gameplay:
+
+https://github.com/user-attachments/assets/874c42f8-dcb0-4942-9140-6971e1151c38
 
 ## A native Minecraft AI mod — no MCP required
 
